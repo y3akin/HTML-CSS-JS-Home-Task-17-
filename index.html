@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Task_17</title>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+      <link rel="stylesheet" href="./style.css" />
+   </head>
+   <body>
+      <!-- Color Changing Ball  -->
+      <h1>Color Changing Ball</h1>
+      <div class="box">
+         <div id="ball"></div>
+       <button class="reset"><i class="fa-solid fa-arrow-rotate-right"></i></button>
+         <div class="btn_wrapper">
+            <button class="btn_g">Green</button>
+            <button class="btn_y">Yellow</button>
+            <button class="btn_r">Red</button>
+         </div>
+      </div>
+
+         <!-- TAP Counter   -->
+
+         <div class="counter">
+            <h2>TAP Counter</h2>
+
+            <h2 id="count">0</h2>
+            <div class="btn_wrapper">
+               <button class="minus tap_btn">-</button>
+               <button class="restart tap_btn"><i class="fa-solid fa-arrow-rotate-right"></i></button>
+               <button class="plus tap_btn">+</button>
+            </div>
+         </div>
+
+         
+       <!-- Form  -->
+      
+         <from>
+          <div class="from">
+            <h2>Sign in</h2>
+            <div class="info">
+              <div class="lable_wrapper">
+              <label for="name">Name:</label>
+            <input type="text" id="name" name="name" /> <br /><br />
+            </div>
+
+            <div class="lable_wrapper">
+              <label for="email">Email:</label>
+            <input type="email" id="email" name="email" /> <br /><br />
+            </div>
+
+            <div class="lable_wrapper">
+              <label for="password">Password:</label>
+              <input type="password" id="password" name="password" />
+              <button class="pass_hide"><i class="fa-solid fa-eye-slash eye"></i></i></button> <br /><br />
+            </div>
+            </div>
+          
+            <input class="submit" type="submit" value="Submit" />
+         </div>
+         </from>
+
+
+      <script src="./script.js"></script>
+   </body>
+</html>

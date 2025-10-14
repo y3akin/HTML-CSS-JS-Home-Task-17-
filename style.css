@@ -1,0 +1,210 @@
+@import url("https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap");
+
+* {
+   font-family: "Ubuntu", sans-serif;
+}
+
+body {
+   background: #eeaeca;
+   background: radial-gradient(
+      circle,
+      rgba(238, 174, 202, 1) 0%,
+      rgba(148, 187, 233, 1) 100%
+   );
+}
+
+/* color changing ball  */
+h1 {
+   margin-top: 50px;
+   text-align: center;
+   font-size: 30px;
+   color: rgb(0, 0, 0);
+}
+
+.box {
+   width: 300px;
+   padding-bottom: 50px;
+   margin-top: 20px;
+   margin-left: 50%;
+   transform: translateX(-50%);
+   background: #2a7b9b;
+   background: #6082b6;
+   border-radius: 10px;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   gap: 50px;
+   box-shadow: 0px 0px 12px 3px rgba(0, 0, 0, 0.39);
+   -webkit-box-shadow: 0px 0px 12px 3px rgba(0, 0, 0, 0.39);
+   -moz-box-shadow: 0px 0px 12px 3px rgba(0, 0, 0, 0.39);
+   position: relative;
+
+   #ball {
+      width: 150px;
+      height: 150px;
+      margin-top: 20px;
+      border-radius: 50%;
+      background: rgb(255, 255, 255);
+      /* border: 2px solid black; */
+      box-shadow: 0px 0px 5px 3px rgba(0, 0, 0, 0.75);
+      -webkit-box-shadow: 0px 0px 5px 3px rgba(0, 0, 0, 0.75);
+      -moz-box-shadow: 0px 0px 5px 3px rgba(0, 0, 0, 0.75);
+   }
+   .reset {
+      background-color: white;
+      border-radius: 3px;
+      padding: 5px;
+      border: none;
+      position: absolute;
+      top: 150px;
+      left: 230px;
+   }
+   .reset:hover {
+      box-shadow: 0px 0px 12px 10px rgba(0, 0, 0, 0.21) inset;
+      -webkit-box-shadow: 0px 0px 12px 10px rgba(0, 0, 0, 0.21) inset;
+      -moz-box-shadow: 0px 0px 12px 10px rgba(0, 0, 0, 0.21) inset;
+      transition: all 0.3s;
+   }
+
+   .btn_wrapper {
+      display: flex;
+      gap: 20px;
+
+      .btn_g {
+         background-color: green;
+         color: white;
+         font-weight: 500;
+         border: none;
+         border-radius: 5px;
+         padding: 10px 15px;
+      }
+
+      .btn_y {
+         background-color: yellow;
+         color: black;
+         font-weight: 500;
+         border: none;
+         border-radius: 5px;
+         padding: 10px 15px;
+      }
+
+      .btn_r {
+         background-color: red;
+         color: white;
+         font-weight: 500;
+         border: none;
+         border-radius: 5px;
+         padding: 10px 15px;
+      }
+
+      button:hover {
+         font-weight: 900;
+         transform: translateY(-1px);
+         box-shadow: 0px 0px 5px 3px rgba(0, 0, 0, 0.26);
+         -webkit-box-shadow: 0px 0px 5px 3px rgba(0, 0, 0, 0.26);
+         -moz-box-shadow: 0px 0px 5px 3px rgba(0, 0, 0, 0.26);
+         transition: all 0.3s;
+      }
+   }
+}
+
+/* TAP Counter  */
+.counter {
+   width: 220px;
+   box-sizing: border-box;
+   padding-bottom: 50px;
+   margin-top: 50px;
+   margin-bottom: 50px;
+   margin-left: 50%;
+   transform: translateX(-50%);
+   border-radius: 10px;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   box-shadow: 0px 0px 12px 3px rgba(0, 0, 0, 0.39);
+   -webkit-box-shadow: 0px 0px 12px 3px rgba(0, 0, 0, 0.39);
+   -moz-box-shadow: 0px 0px 12px 3px rgba(0, 0, 0, 0.39);
+
+   #count {
+      font-size: 58px;
+      margin: 0;
+   }
+
+   .btn_wrapper {
+      margin-top: 25px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+
+      .tap_btn {
+         padding: 5px 18px;
+         border-radius: 10px;
+         border: none;
+         font-weight: 900;
+         font-size: 16px;
+         border: 1px solid rgba(80, 78, 78, 0.509);
+      }
+
+      .tap_btn:hover {
+         transform: translateY(-1px);
+         box-shadow: 0px 0px 5px 3px rgba(0, 0, 0, 0.26);
+         -webkit-box-shadow: 0px 0px 5px 3px rgba(0, 0, 0, 0.26);
+         -moz-box-shadow: 0px 0px 5px 3px rgba(0, 0, 0, 0.26);
+         transition: all 0.3s;
+      }
+   }
+}
+
+/* From  */
+.from {
+   margin-top: 60px;
+   margin-left: 50%;
+   transform: translateX(-50%);
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   margin-bottom: 50px;
+
+   h2 {
+      margin-bottom: 20px;
+   }
+
+   .lable_wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: right;
+      gap: 25px;
+      position: relative;
+   }
+
+   input {
+      border: none;
+      border-radius: 5px;
+      outline: none;
+      font-size: 14px;
+      padding: 4px;
+   }
+
+   .pass_hide {
+      background-color: transparent;
+      border: none;
+      position: absolute;
+      left: 300px;
+      color: rgba(29, 29, 29, 0.815);
+   }
+
+   .pass_hide:hover {
+      color: black;
+   }
+
+   .submit {
+      margin-top: 10px;
+      padding: 10px 15px;
+      font-weight: 600;
+   }
+   .submit:hover {
+      background-color: aqua;
+      color: white;
+      transition: all 0.3s;
+   }
+}
